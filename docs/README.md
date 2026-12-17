@@ -1,4 +1,4 @@
-> **2026-11-12 当前入口 / Current entry:** 产品已通过 [PR #120](https://github.com/Maximora-byte/swu-happyrun/pull/120) 合入 main。请先读[集成记录](integration-candidate.md)、[本地工作台](desktop.md)和[MuMu 工具](mumu-desktop.md)。历史 PR 地图中的 `main@f578b17d` 不代表现在的 main。
+> **2026-11-12 当前入口 / Current entry:** 产品已通过 [PR #120](https://github.com/matchallcode/swu-happyrun/pull/120) 合入 main。请先读[集成记录](integration-candidate.md)、[本地工作台](desktop.md)和[MuMu 工具](mumu-desktop.md)。历史 PR 地图中的 `main@f578b17d` 不代表现在的 main。
 > Main includes the product. Historical branch snapshots and device receipts remain version-bound.
 
 # 文档导航 / Documentation index

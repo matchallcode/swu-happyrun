@@ -25,7 +25,7 @@ def setup(monkeypatch, tmp_path):
         "GITHUB_EVENT_NAME": "push",
         "GITHUB_REF": "refs/heads/dot/android-foreground-agent",
         "GITHUB_SHA": "a" * 40,
-        "GITHUB_REPOSITORY": "Maximora-byte/swu-happyrun",
+        "GITHUB_REPOSITORY": "matchallcode/swu-happyrun",
         "RUNNER_ENVIRONMENT": "github-hosted",
         "RUNNER_OS": "Linux",
         "HAPPYRUN_ANDROID_API": "35",
@@ -39,7 +39,7 @@ def setup(monkeypatch, tmp_path):
                 "before": "8f9f3351ee2d297f58c55b8b1c1dcf31ff33ff17",
                 "after": "a" * 40,
                 "ref": "refs/heads/dot/android-foreground-agent",
-                "repository": {"full_name": "Maximora-byte/swu-happyrun"},
+                "repository": {"full_name": "matchallcode/swu-happyrun"},
             }
         )
     )
@@ -166,9 +166,9 @@ def synchronize_event(monkeypatch):
                 "head": {
                     "sha": "a" * 40,
                     "ref": "dot/android-foreground-agent",
-                    "repo": {"full_name": "Maximora-byte/swu-happyrun"},
+                    "repo": {"full_name": "matchallcode/swu-happyrun"},
                 },
-                "base": {"repo": {"full_name": "Maximora-byte/swu-happyrun"}},
+                "base": {"repo": {"full_name": "matchallcode/swu-happyrun"}},
             },
         }
     )

@@ -220,7 +220,7 @@ jobs:
         if: >-
           steps.runtime_gate.outputs.authorized == 'true' &&
           github.job == 'remote-https' && matrix.api == 35 &&
-          github.repository == 'Maximora-byte/swu-happyrun' &&
+          github.repository == 'matchallcode/swu-happyrun' &&
           github.event.before == '8f9f3351ee2d297f58c55b8b1c1dcf31ff33ff17' &&
           github.event_name == 'push' && github.ref == 'refs/heads/dot/android-foreground-agent' &&
           github.event.after == github.sha
@@ -344,7 +344,7 @@ jobs:
         if: >-
           steps.runtime_gate.outputs.authorized == 'true' &&
           github.job == 'remote-https' && matrix.api == 35 &&
-          github.repository == 'Maximora-byte/swu-happyrun' &&
+          github.repository == 'matchallcode/swu-happyrun' &&
           github.event.before == '8f9f3351ee2d297f58c55b8b1c1dcf31ff33ff17' &&
           github.event_name == 'push' && github.ref == 'refs/heads/dot/android-foreground-agent' &&
           github.event.after == github.sha
