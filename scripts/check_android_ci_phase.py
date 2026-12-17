@@ -7,7 +7,7 @@ import os
 import subprocess
 from pathlib import Path
 
-REPOSITORY = "Maximora-byte/swu-happyrun"
+REPOSITORY = "matchallcode/swu-happyrun"
 BRANCH = "refs/heads/dot/android-foreground-agent"
 # Same-round HTTPS API35 diagnostic only, exact transition.
 BEFORE = "8f9f3351ee2d297f58c55b8b1c1dcf31ff33ff17"

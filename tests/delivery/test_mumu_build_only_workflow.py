@@ -34,7 +34,7 @@ def check_build_only(text):
         "contents: read",
         "persist-credentials: false",
         "timeout-minutes: 20",
-        "github.repository == 'Maximora-byte/swu-happyrun'",
+        "github.repository == 'matchallcode/swu-happyrun'",
         "dot/mumu-own-https-runner",
         "head.repo.full_name == github.repository",
         "'platforms;android-35' 'build-tools;35.0.0' </dev/null",

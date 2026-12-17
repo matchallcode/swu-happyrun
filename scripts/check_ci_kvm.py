@@ -11,7 +11,7 @@ def main() -> int:
     expected = {
         "HAPPYRUN_KVM_APPROVED_THIS_RUN": "true",
         "GITHUB_ACTIONS": "true",
-        "GITHUB_REPOSITORY": "Maximora-byte/swu-happyrun",
+        "GITHUB_REPOSITORY": "matchallcode/swu-happyrun",
         "RUNNER_ENVIRONMENT": "github-hosted",
         "RUNNER_OS": "Linux",
     }
@@ -24,7 +24,7 @@ def main() -> int:
     ):
         raise SystemExit("KVM grant refused: only reviewed HTTPS API35 diagnostic")
     event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
-    repository = "Maximora-byte/swu-happyrun"
+    repository = "matchallcode/swu-happyrun"
     branch = "dot/android-foreground-agent"
     event_name = os.environ.get("GITHUB_EVENT_NAME")
     push = (

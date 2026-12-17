@@ -12,7 +12,7 @@ permissions:
 jobs:
   compile-adapter:
     if: >-
-      github.repository == 'Maximora-byte/swu-happyrun' &&
+      github.repository == 'matchallcode/swu-happyrun' &&
       ((github.event_name == 'push' && github.ref == 'refs/heads/dot/mumu-own-https-runner') ||
        (github.event_name == 'pull_request' &&
         github.event.pull_request.head.repo.full_name == github.repository &&

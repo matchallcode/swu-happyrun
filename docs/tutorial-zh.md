@@ -1,7 +1,7 @@
 # HappyRun 新手使用教程
 
 本教程面向第一次运行本地工作台的用户。先跑通**合成模拟**，不需要手机、MuMu、学校账号或 Root。
-产品已通过 [PR #120](https://github.com/Maximora-byte/swu-happyrun/pull/120) 合入 main；准确版本、软件检查和限制见[集成记录](integration-candidate.md)。
+产品已通过 [PR #120](https://github.com/matchallcode/swu-happyrun/pull/120) 合入 main；准确版本、软件检查和限制见[集成记录](integration-candidate.md)。
 本文不提供伪造学校数据、绕过校验或上传运动记录的方法。
 
 ## 1. 先知道能做什么
@@ -24,7 +24,7 @@
 首次取得源码：
 
 ```sh
-git clone https://github.com/Maximora-byte/swu-happyrun.git
+git clone https://github.com/matchallcode/swu-happyrun.git
 cd swu-happyrun
 git log -1 --format=fuller
 git rev-parse HEAD
